@@ -1,0 +1,11 @@
+version: '2.1'
+services:
+  hbase:
+    image: harisekhon/hbase:latest
+    container_name: hbase_traffic
+    hostname: hbase_host
+    ports:
+      - "16010:16010" # Mở cổng Giao diện Web UI để xem bảng
+      - "9090:9090"   # Mở cổng Thrift để Python nạp dữ liệu vào
+      - "2181:2181"   # Mở cổng Zookeeper (Bắt buộc của HBase)
+    restart: always

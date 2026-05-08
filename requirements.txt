@@ -1,0 +1,10 @@
+happybase
+pandas
+scikit-learn
+matplotlib
+joblib
+streamlit
+folium
+streamlit-folium
+requests
+plotly
